@@ -1,0 +1,9 @@
+# /Hasnain Event Planner | Birthday Decorator & wedding planner in Rawalpindi/
+
+Canonical Origin: https://haseeb-demo.github.io/hasnain-event-planner-birthday-decorator-wedding-planner-in-rawalpindi
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/hasnain-event-planner-birthday-decorator-wedding-planner-in-rawalpindi/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/hasnain-event-planner-birthday-decorator-wedding-planner-in-rawalpindi/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/hasnain-event-planner-birthday-decorator-wedding-planner-in-rawalpindi/robots.txt): Crawler rules and permissions.
